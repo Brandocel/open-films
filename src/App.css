@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/* opcional */
+html, body, #root {
+  height: 100%;
+}

@@ -2,6 +2,7 @@ import StickyHeader from "./components/StickyHeader";
 import HeroSection from "./components/HeroSection";
 import PortfolioSection from "./components/PortfolioSection";
 import AboutSection from "./components/AboutSection";
+import FilmsSection from "./components/FilmsSection";
 
 export default function App() {
   return (
@@ -10,6 +11,7 @@ export default function App() {
       <StickyHeader />
       <PortfolioSection />
       <AboutSection />
+      <FilmsSection />
     </>
   );
 }

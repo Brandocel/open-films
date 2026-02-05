@@ -2,14 +2,11 @@ import AboutVideo from "../assets/about/VID 1.mov";
 
 export default function AboutSection() {
   return (
-    <section id="about" className="w-full bg-[#F4F2EF]">
+    <section id="about" className="w-full bg-[#EFEFEF]">
       {/* TOP */}
       <div className="mx-auto w-full max-w-[90rem] px-[2.5rem] pt-[3rem] pb-[2rem]">
-        {/* Bloque centrado */}
         <div className="mx-auto w-full max-w-[1100px]">
-          {/* 2 columnas como Figma */}
           <div className="grid grid-cols-1 md:grid-cols-[237px_1fr] gap-x-[72px]">
-            {/* Título */}
             <h2
               className="
                 text-[#111111]
@@ -28,7 +25,6 @@ export default function AboutSection() {
               ABOUT US
             </h2>
 
-            {/* Texto (876px) */}
             <div
               className="
                 w-full md:w-[876px]
@@ -51,11 +47,7 @@ export default function AboutSection() {
 
               <p className="mb-[16px]">
                 At{" "}
-                {/* ✅ “bold” controlado (no súper negrita) */}
-                <span
-                  className="text-[#111111]"
-                  style={{ fontWeight: 600 }} // prueba 500 o 600
-                >
+                <span className="text-[#111111]" style={{ fontWeight: 600 }}>
                   Open Films®
                 </span>{" "}
                 we craft cinematic love stories, because every couple deserves more than
@@ -80,10 +72,16 @@ export default function AboutSection() {
         </div>
       </div>
 
-      {/* BOTTOM: video */}
-      <div className="w-full">
+      {/* ✅ Separación extra antes del video */}
+      <div className="w-full mt-[2.5rem] md:mt-[4rem] lg:mt-[6rem]">
         <video
-          className="w-full h-[420px] object-cover block"
+          className="
+            w-full
+            h-[420px] md:h-[520px] lg:h-[620px]
+            object-cover
+            object-top
+            block
+          "
           src={AboutVideo}
           autoPlay
           muted

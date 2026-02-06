@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import BannerImage from "../assets/contac/banner.jpg";
 import InstagramIcon from "../assets/footer/intagram.svg";
 import TiktokIcon from "../assets/footer/tiktok.svg";
@@ -202,29 +203,31 @@ export default function Contact() {
 					</div>
 
 					<div className="flex items-center gap-[clamp(16px,2vw,24px)] text-[clamp(10px,0.83vw,12px)] tracking-[0]">
-						<a
-							href="#"
-							className="underline underline-offset-4"
-							style={{
-								fontFamily:
-									"Satoshi, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif",
-								fontWeight: 500,
-							}}
-						>
-							Privacy Policy
-						</a>
-						<a
-							href="#"
-							className="underline underline-offset-4"
-							style={{
-								fontFamily:
-									"Satoshi, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif",
-								fontWeight: 500,
-							}}
-						>
-							Terms & Conditions
-						</a>
-					</div>
+  <Link
+    to="/privacy-policy"
+    className="underline underline-offset-4 hover:opacity-80"
+    style={{
+      fontFamily:
+        "Satoshi, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif",
+      fontWeight: 500,
+    }}
+  >
+    Privacy Policy
+  </Link>
+
+  <Link
+    to="/terms"
+    className="underline underline-offset-4 hover:opacity-80"
+    style={{
+      fontFamily:
+        "Satoshi, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif",
+      fontWeight: 500,
+    }}
+  >
+    Terms & Conditions
+  </Link>
+</div>
+
 				</div>
 			</footer>
 		</section>

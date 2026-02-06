@@ -11,15 +11,16 @@ import Contact from "./components/Contact";
 
 export default function App() {
   return (
-    <>
+    <div className="min-h-screen">
       <HeroSection />
       <StickyHeader />
+
       <PortfolioSection />
       <AboutSection />
       <FilmsSection />
       <Galery />
       <Toolssection />
       <Contact />
-    </>
+    </div>
   );
 }
